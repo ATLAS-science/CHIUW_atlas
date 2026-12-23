@@ -1,0 +1,43 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:akihiro-hayashi-dblpbjxdffa,Akihiro Hayashi,,1,0,0,0,0,0,0,2019,2019,2019,2,0,high,one spelling of the name
+name:clemens-grelck-dblpfexbdad,Clemens Grelck,,1,0,0,0,0,0,0,2019,2019,2019,2,1,high,one spelling of the name
+name:per-fuchs-dblpcghxbchb,Per Fuchs,,1,0,0,0,0,0,0,2019,2019,2019,2,1,high,one spelling of the name
+name:pieter-hijma-dblpdcxbabac,Pieter Hijma,,1,0,0,0,0,0,0,2019,2019,2019,2,1,high,one spelling of the name
+name:sri-raj-paul-dblpbhdxejgg,Sri Raj Paul,,1,0,0,0,0,0,0,2019,2019,2019,2,0,high,one spelling of the name
+name:vivek-sarkar-dblpsxviveksarkar,Vivek Sarkar,,1,0,0,0,0,0,0,2019,2019,2019,2,0,high,one spelling of the name
+name:bradford-l-chamberlain-dblpbfxcihd,Bradford L. Chamberlain,,0,0,0,0,0,4,0,2015,2019,2015 2019,0,-1,medium,"speaker or session chair only, known by name"
+name:elliot-ronaghan-dblpchbxgaih,Elliot Ronaghan,,0,0,0,0,0,4,0,2015,2019,2015 2019,0,-1,medium,"speaker or session chair only, known by name"
+name:michael-ferguson-dblpfbxjcic,Michael Ferguson,,0,0,0,0,0,4,0,2015,2019,2015 2019,0,-1,medium,"speaker or session chair only, known by name"
+name:ben-harshbarger-dblpbgdxdgfi,Ben Harshbarger,,0,0,0,0,0,3,0,2015,2019,2015 2019,0,-1,medium,"speaker or session chair only, known by name"
+name:gregory-titus,Gregory Titus,,0,0,0,0,0,3,0,2015,2019,2015 2019,0,-1,medium,"speaker or session chair only, known by name"
+name:benjamin-robbins-dblpcdexhgff,Benjamin Robbins,,0,0,0,0,0,2,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:david-iten,David Iten,,0,0,0,0,0,2,0,2015,2019,2015 2019,0,-1,medium,"speaker or session chair only, known by name"
+name:sung-eun-choi-dblpffxecif,Sung-Eun Choi,,0,0,0,0,0,2,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:alex-heye-dblpcdexhhhd,Alex Heye,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:anshu-dubey-dblphjxgdee,Anshu Dubey,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:benjamin-albrecht-dblpjcxibhi,Benjamin Albrecht,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:bibek-ghimire-dblpbijxbcfc,Bibek Ghimire,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:brian-guarraci-dblpjbxdfib,Brian Guarraci,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:catherine-olschanowsky-dblpaexbdgi,Catherine Olschanowsky,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:david-g-wonnacott-dblpjgxedih,David G. Wonnacott,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:doru-thom-popovici-dblpbdgxaddh,Doru-Thom Popovici,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:dylan-stark-dblpgjxbjci,Dylan Stark,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:franz-franchetti-dblpfdxgeff,Franz Franchetti,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:george-stelle-dblphexbajgd,George Stelle,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:ian-j-bertolacci-dblpbgdxdggc,Ian J. Bertolacci,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:jens-breitbart-dblpdjxhedg,Jens Breitbart,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:laura-brown-dblpbdaxgdci,Laura Brown,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:louis-jenkins-dblpcaixaddf,Louis Jenkins,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:lydia-duncan-dblpchbxgedh,Lydia Duncan,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:marcin-zalewski-dblpcdxjff,Marcin Zalewski,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:mauricio-breternitz-dblpbxmauriciobreternitz,Mauricio Breternitz,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:michael-merrill-dblpbifxdjaj,Michael Merrill,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:michelle-mills-strout-dblpagxcj,Michelle Mills Strout,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:mike-chu-dblpbcixfchg,Mike Chu,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:nikhil-padmanabhan-dblpbidxidjb,Nikhil Padmanabhan,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:sparsh-mittal-dblpjhxjfcd,Sparsh Mittal,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:steven-k-reinhardt-dblprxstevenkreinhardt,Steven K. Reinhardt,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:timothy-neumann,Timothy Neumann,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:tom-macdonald-dblpecxgaea,Tom MacDonald,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:william-reus-dblpchbxgbae,William Reus,,0,0,0,0,0,1,0,2019,2019,2019,0,-1,medium,"speaker or session chair only, known by name"
+name:william-w-carlson-dblpdhxbhgf,William W. Carlson,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"

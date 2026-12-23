@@ -1,0 +1,22 @@
+# Settings of the CHIUW atlas. Read by tools/build_atlas.py.
+id: chiuw
+short: "CHIUW"
+name: "Chapel Implementers and Users Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CHIUW_atlas
+site: https://atlas-science.github.io/CHIUW_atlas/
+intro: >-
+  Every circle is a person who took part in CHIUW, the Chapel Implementers and Users Workshop:
+  a workshop on Chapel, a programming language for supercomputers.
+  It met with IPDPS (a conference on parallel computing) in most years, and with PLDI in 2015 and 2019.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://chapel-lang.org/CHIUW2015.html, https://pldi19.sigplan.org/home/CHIUW-2019).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the meetings held with IPDPS and those held alone.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,21 @@
+# CHIUW 2015 (2nd CHIUW), held with PLDI 2015
+# source: https://chapel-lang.org/CHIUW2015.html (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Tom MacDonald {Tom MacDonald Dblpecxgaea} [organizer]
+@session Programme | 
+@talk Chapel Boot Camp | Bradford L. Chamberlain {Bradford L. Chamberlain Dblpbfxcihd}
+@talk Practical Diamond Tiling for Stencil Computations Using Chapel Iterators | Michelle Mills Strout {Michelle Mills Strout Dblpagxcj}; Ian J. Bertolacci {Ian J. Bertolacci Dblpbgdxdggc}; Catherine Olschanowsky {Catherine Olschanowsky Dblpaexbdgi}; Ben Harshbarger {Ben Harshbarger Dblpbgdxdgfi}; Bradford L. Chamberlain {Bradford L. Chamberlain Dblpbfxcihd}; David G. Wonnacott {David G. Wonnacott Dblpjgxedih}
+@talk A Study of Red-Black SOR Parallelization Using Chapel, D, and Go Languages | Sparsh Mittal {Sparsh Mittal Dblpjhxjfcd}
+@talk Data-Centric Locality in Chapel | Ben Harshbarger {Ben Harshbarger Dblpbgdxdgfi}
+@talk Parallac: Using Chapel with ARM Clusters | Brian Guarraci {Brian Guarraci Dblpjbxdfib}
+@talk Hierarchical Locale Models in Chapel | Sung-Eun Choi {Sung-Eun Choi Dblpffxecif}; David Iten; Elliot Ronaghan {Elliot Ronaghan Dblpchbxgaih}; Gregory Titus
+@keynote Shared Memory HPC Programming: Past, Present, and Future | William W. Carlson {William W. Carlson Dblpdhxbhgf}
+@talk Vectorization of Chapel Code | Elliot Ronaghan {Elliot Ronaghan Dblpchbxgaih}
+@talk The Chapel Memory Consistency Model | Sung-Eun Choi {Sung-Eun Choi Dblpffxecif}; Michael Ferguson {Michael Ferguson Dblpfbxjcic}; Elliot Ronaghan {Elliot Ronaghan Dblpchbxgaih}; Gregory Titus
+@talk Fast Fourier Transforms in Chapel | Doru-Thom Popovici {Doru-Thom Popovici Dblpbdgxaddh}; Franz Franchetti {Franz Franchetti Dblpfdxgeff}
+@talk A Preliminary Performance Comparison of Chapel to MPI and MPI/OpenMP | Laura Brown {Laura Brown Dblpbdaxgdci}
+@talk Data flow programming - a high performance and highly complicated programming concept? | Jens Breitbart {Jens Breitbart Dblpdjxhedg}
+@talk If you can dodge a wrench, you can dodge a ball | Dylan Stark {Dylan Stark Dblpgjxbjci}; George Stelle {George Stelle Dblphexbajgd}
+@talk A Progress Report on COHX: Chapel on HSA + XTQ | Mauricio Breternitz {Mauricio Breternitz Dblpbxmauriciobreternitz}; Bibek Ghimire {Bibek Ghimire Dblpbijxbcfc}; Mike Chu {Mike Chu Dblpbcixfchg}; Steven K. Reinhardt {Steven K. Reinhardt Dblprxstevenkreinhardt}
