@@ -1,0 +1,4 @@
+# One row per edition of CHIUW. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2015	2	pldi	June 13-14, 2015	Portland, OR, USA	https://chapel-lang.org/CHIUW2015.html
+2	2019	6	pldi	June 22, 2019	Phoenix, AZ, USA	https://pldi19.sigplan.org/home/CHIUW-2019

@@ -1,0 +1,16 @@
+# CHIUW 2019 (6th CHIUW), held with PLDI 2019
+# source: https://pldi19.sigplan.org/home/CHIUW-2019 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Benjamin Robbins {Benjamin Robbins Dblpcdexhgff} [organizer]; Michael Ferguson {Michael Ferguson Dblpfbxjcic} [organizer]; Nikhil Padmanabhan {Nikhil Padmanabhan Dblpbidxidjb} [organizer]; Bradford L. Chamberlain {Bradford L. Chamberlain Dblpbfxcihd} [organizer]
+@session Programme | 
+@talk Chapel 101 | Bradford L. Chamberlain {Bradford L. Chamberlain Dblpbfxcihd}
+GPUIterator: Bridging the Gap between Chapel and GPU Platforms | Akihiro Hayashi {Akihiro Hayashi Dblpbjxdffa}; Sri Raj Paul {Sri Raj Paul Dblpbhdxejgg}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+@talk Calling Chapel Code: Interoperability Improvements | Lydia Duncan {Lydia Duncan Dblpchbxgedh}; David Iten
+@talk Towards Radix Sorting in the Chapel Standard Library | Michael Ferguson {Michael Ferguson Dblpfbxjcic}
+Implementing Stencil Problems in Chapel: An Experience Report | Per Fuchs {Per Fuchs Dblpcghxbchb}; Pieter Hijma {Pieter Hijma Dblpdcxbabac}; Clemens Grelck {Clemens Grelck Dblpfexbdad}
+@talk Chapel Unblocked: Recent Communication Optimizations in Chapel | Elliot Ronaghan {Elliot Ronaghan Dblpchbxgaih}; Ben Harshbarger {Ben Harshbarger Dblpbgdxdgfi}; Gregory Titus; Michael Ferguson {Michael Ferguson Dblpfbxjcic}
+@keynote Programming Abstractions for Orchestration of HPC Scientific Computing | Anshu Dubey {Anshu Dubey Dblphjxgdee}
+@talk Arkouda: Interactive Data Exploration Backed by Chapel | Michael Merrill {Michael Merrill Dblpbifxdjaj}; William Reus {William Reus Dblpchbxgbae}; Timothy Neumann
+@talk Chapel Graph Library (CGL) | Louis Jenkins {Louis Jenkins Dblpcaixaddf}; Marcin Zalewski {Marcin Zalewski Dblpcdxjff}
+@talk Chapel in Cray HPO | Benjamin Albrecht {Benjamin Albrecht Dblpjcxibhi}; Alex Heye {Alex Heye Dblpcdexhhhd}; Benjamin Robbins {Benjamin Robbins Dblpcdexhgff}

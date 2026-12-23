@@ -1,0 +1,32 @@
+# One row per programme item of CHIUW. Read by tools/import_items.py.
+year	kind	title	people	source
+2015	session	Organizers		https://chapel-lang.org/CHIUW2015.html
+2015	talk	Organizing committee	Tom MacDonald [organizer]#42/6040	https://chapel-lang.org/CHIUW2015.html
+2015	session	Programme		https://chapel-lang.org/CHIUW2015.html
+2015	talk	Chapel Boot Camp	Bradford L. Chamberlain#15/2873	https://chapel-lang.org/CHIUW2015.html
+2015	talk	Practical Diamond Tiling for Stencil Computations Using Chapel Iterators	Michelle Mills Strout#06/29;Ian J. Bertolacci#163/3662;Catherine Olschanowsky#04/1368;Ben Harshbarger#163/3658;Bradford L. Chamberlain#15/2873;David G. Wonnacott#96/4387	https://chapel-lang.org/CHIUW2015.html
+2015	talk	A Study of Red-Black SOR Parallelization Using Chapel, D, and Go Languages	Sparsh Mittal#97/9523	https://chapel-lang.org/CHIUW2015.html
+2015	talk	Data-Centric Locality in Chapel	Ben Harshbarger#163/3658	https://chapel-lang.org/CHIUW2015.html
+2015	talk	Parallac: Using Chapel with ARM Clusters	Brian Guarraci#91/3581	https://chapel-lang.org/CHIUW2015.html
+2015	talk	Hierarchical Locale Models in Chapel	Sung-Eun Choi#55/4285;David Iten#;Elliot Ronaghan#271/6087;Gregory Titus#	https://chapel-lang.org/CHIUW2015.html
+2015	keynote	Shared Memory HPC Programming: Past, Present, and Future	William W. Carlson#37/1765	https://chapel-lang.org/CHIUW2015.html
+2015	talk	Vectorization of Chapel Code	Elliot Ronaghan#271/6087	https://chapel-lang.org/CHIUW2015.html
+2015	talk	The Chapel Memory Consistency Model	Sung-Eun Choi#55/4285;Michael Ferguson#51/9282;Elliot Ronaghan#271/6087;Gregory Titus#	https://chapel-lang.org/CHIUW2015.html
+2015	talk	Fast Fourier Transforms in Chapel	Doru-Thom Popovici#136/0337;Franz Franchetti#53/6455	https://chapel-lang.org/CHIUW2015.html
+2015	talk	A Preliminary Performance Comparison of Chapel to MPI and MPI/OpenMP	Laura Brown#130/6328	https://chapel-lang.org/CHIUW2015.html
+2015	talk	Data flow programming - a high performance and highly complicated programming concept?	Jens Breitbart#39/7436	https://chapel-lang.org/CHIUW2015.html
+2015	talk	If you can dodge a wrench, you can dodge a ball	Dylan Stark#69/1928;George Stelle#74/10963	https://chapel-lang.org/CHIUW2015.html
+2015	talk	A Progress Report on COHX: Chapel on HSA + XTQ	Mauricio Breternitz#b/MauricioBreternitz;Bibek Ghimire#189/1252;Mike Chu#128/5276;Steven K. Reinhardt#r/StevenKReinhardt	https://chapel-lang.org/CHIUW2015.html
+2019	session	Organizers		https://pldi19.sigplan.org/home/CHIUW-2019
+2019	talk	Organizing committee	Benjamin Robbins [organizer]#234/7655;Michael Ferguson [organizer]#51/9282;Nikhil Padmanabhan [organizer]#183/8391;Bradford L. Chamberlain [organizer]#15/2873	https://pldi19.sigplan.org/home/CHIUW-2019
+2019	session	Programme		https://pldi19.sigplan.org/home/CHIUW-2019
+2019	talk	Chapel 101	Bradford L. Chamberlain#15/2873	https://pldi19.sigplan.org/home/CHIUW-2019
+2019	paper	GPUIterator: Bridging the Gap between Chapel and GPU Platforms	Akihiro Hayashi#19/3550;Sri Raj Paul#173/4966;Vivek Sarkar#s/VivekSarkar	https://pldi19.sigplan.org/home/CHIUW-2019
+2019	talk	Calling Chapel Code: Interoperability Improvements	Lydia Duncan#271/6437;David Iten#	https://pldi19.sigplan.org/home/CHIUW-2019
+2019	talk	Towards Radix Sorting in the Chapel Standard Library	Michael Ferguson#51/9282	https://pldi19.sigplan.org/home/CHIUW-2019
+2019	paper	Implementing Stencil Problems in Chapel: An Experience Report	Per Fuchs#267/1271;Pieter Hijma#32/10102;Clemens Grelck#54/1303	https://pldi19.sigplan.org/home/CHIUW-2019
+2019	talk	Chapel Unblocked: Recent Communication Optimizations in Chapel	Elliot Ronaghan#271/6087;Ben Harshbarger#163/3658;Gregory Titus#;Michael Ferguson#51/9282	https://pldi19.sigplan.org/home/CHIUW-2019
+2019	keynote	Programming Abstractions for Orchestration of HPC Scientific Computing	Anshu Dubey#79/6344	https://pldi19.sigplan.org/home/CHIUW-2019
+2019	talk	Arkouda: Interactive Data Exploration Backed by Chapel	Michael Merrill#185/3909;William Reus#271/6104;Timothy Neumann#	https://pldi19.sigplan.org/home/CHIUW-2019
+2019	talk	Chapel Graph Library (CGL)	Louis Jenkins#208/0335;Marcin Zalewski#23/955	https://pldi19.sigplan.org/home/CHIUW-2019
+2019	talk	Chapel in Cray HPO	Benjamin Albrecht#92/8178;Alex Heye#234/7773;Benjamin Robbins#234/7655	https://pldi19.sigplan.org/home/CHIUW-2019
